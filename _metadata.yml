@@ -1,0 +1,25 @@
+author:
+  - name: Rick Gilmore
+    email: rog1@psu.edu
+    affil-id: 1
+affiliations:
+  - id: 1
+    name: Department of Psychology
+format: 
+  revealjs:
+    footer: "[Open Scholarship Bootcamp 2026 • Day 1](https://penn-state-open-science.github.io/bootcamp-2026/day-1.html#day_1_pm_session_2) | © 2026 by Rick Gilmore under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+    slide-number: true
+    fig-align: center
+    logo: https://brand.psu.edu/images/backgrounds/penn-state-shield.jpg
+    bibliography: [include/bib/packages.bib, include/bib/data-viz.bib, include/bib/quarto-I.bib]
+    csl: include/bib/apa.csl
+    theme: [serif, include/css/psu.scss]
+    mainfont: roboto
+    code-fold: true
+    code-tools: true
+    chalkboard: true
+    link-external-icon: true
+    citations-hover: true
+knitr:
+  opts_chunk:
+    fig.path: include/fig

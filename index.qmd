@@ -1,0 +1,317 @@
+---
+title: "Quarto: A tool for open scholarship"
+subtitle: "Part I"
+---
+
+# Preliminaries
+
+## Follow-along
+
+```{r}
+#| label: fig-talk-qr-code
+#| echo: false
+#| fig-cap: "https://penn-state-open-science.github.io/bootcamp-2026-quarto-I/"
+
+plot(qrcode::qr_code("https://penn-state-open-science.github.io/bootcamp-2026-quarto-I/"))
+```
+
+## Agenda
+
+- Motivation
+- Installing the tools
+- Case study
+- Wrap up
+
+# Motivation
+
+---
+
+```{mermaid}
+%%| label: fig-scholarly-workflow
+%%| fig-cap: "A sample scholarly workflow"
+flowchart LR
+  A(["Idea"]) --> B["Proposal"]
+  B --> C("Project_1")
+  B --> D("Project_2")
+  C --> E["IRB_protocol"]
+  D --> E
+  C --> F["Lab_protocol"]
+  D --> F
+  C --> G["Data_pipeline_1"]
+  D --> H["Data_pipeline_2"]
+  B --> I["Conference_presentation"]
+  F --> I
+  G --> I
+  C --> I
+  I --> J["Journal_manuscript"]
+  H --> K["Lab_mtg_report"]
+  K --> J
+  F --> J
+```
+
+## Documents have many parts...
+
+```{mermaid}
+%%| label: fig-document-parts
+%%| fig-cap: "Components of a scholarly document"
+flowchart LR
+  A("Data") --> B["Data_pipeline"]
+  B --> C("Figure_1")
+  B --> D("Figure_2")
+  B --> E("Table_1")
+  F("Text") --> G["Document"]
+  H("References") --> G
+  C --> G
+  D --> G
+  E --> G
+```
+
+## Challenges
+
+>"I just found a typo in our data file. We need to re-run all of the analyses and regenerate all of the stats, figures, and tables ASAP. The submission deadline is tomorrow!"
+
+---
+
+>"Can we make the typefaces and axes the same in Figures 1 and 2? The submission deadline is tomorrow!"
+
+---
+
+>"We need to submit our grant progress report by tomorrow!"
+
+## More challenges
+
+- Reducing duplication of effort
+- Re-using our own hard work
+- Making our own work **reproducible**^["Same result today as we got yesterday."]...
+- & **transparent**^["Clear what was done to get from A to B"]
+
+## Solution
+
+- DRY WIT
+  - Don't Repeat Yourself
+  - Write It Down
+
+---
+
+![](https://quotefancy.com/media/wallpaper/3840x2160/4223300-Daniel-Handler-Quote-Don-t-repeat-yourself-It-s-not-only.jpg)
+
+---
+
+![](https://quotefancy.com/media/wallpaper/3840x2160/8572780-Ernest-Hemingway-Quote-Live-it-up-so-you-can-write-it-down.jpg)
+
+## Computational notebooks
+
+- Automate as much as possible
+- Re-use text, code, figures
+
+![](https://www.justologist.com/content/images/2023/08/maxresdefault-3-1.jpg)
+
+---
+
+![<https://quarto.org>](include/img/quarto-logo.png)
+
+---
+
+![](include/img/jupyter-logo.png)
+
+---
+
+![@Wilson2014-oa](include/img/wilson-etal-plos.png)
+
+---
+
+:::: {.columns}
+::: {.column width=50%}
+![](include/img/wilson-plos-2024-best-2-annotate-dry.png)
+:::
+::: {.column width=50%}
+![@Wilson2014-oa](include/img/wilson-plos-2014-best-1.png)
+:::
+::::
+
+---
+
+:::: {.columns}
+::: {.column width=50%}
+![](include/img/wilson-plos-2024-best-2.png)
+:::
+::: {.column width=50%}
+![@Wilson2014-oa](include/img/wilson-plos-2014-best-1.png)
+:::
+::::
+
+## Things you can make with Quarto
+
+- Talk slides
+- Web sites (personal/project/courses)
+- Data processing & visualization pipelines/reports
+- Manuscripts, books, training manuals
+- Interactive visualizations (apps)
+
+# Installing the tools
+
+## Install R
+
+![<https://cran.rstudio.com>](include/img/cran-r.png)
+
+## Install RStudio
+
+![<https://posit.co/download/rstudio-desktop/>](include/img/install-rstudio.png)
+
+## Install Quarto
+
+![<https://quarto.org/docs/get-started/>](include/img/install-quarto.png)
+
+## Launch RStudio
+
+![](include/img/rstudio-open.png)
+
+# Case studies
+
+## Template repository
+
+- Hosted on [GitHub](https://github.com)
+- Sample files for you to explore
+- Hello World
+- Slides
+
+---
+
+![<https://github.com/penn-state-open-science/bootcamp-2025-quarto-I-template>](include/img/github-template.png){fig-align="center"}
+
+---
+
+![](include/img/code-button.png){fig-align="center"}
+
+---
+
+![](include/img/copy-url-to-clipboard.png){fig-align="center"}
+
+## In RStudio
+
+:::: {.columns}
+::: {.column width=50%}
+![](include/img/file-menu.png){fig-align="center"}
+:::
+::: {.column width=50%}
+![](include/img/new-project.png){fig-align="center"}
+:::
+::::
+
+---
+
+![](include/img/new-project-wizard.png){fig-align="center"}
+
+---
+
+![](include/img/create-project-from-version-control.png){fig-align="center"}
+
+---
+
+![](include/img/paste-github-url.png){fig-align="center"}
+
+---
+
+![](include/img/quarto-I-template-files.png){fig-align="center"}
+
+## Load the R packages
+
+![](include/img/renv-restore.png){fig-align="center"}
+
+## Open `hello-world.qmd`
+
+![](include/img/open-hello-world.png){fig-align="center"}
+
+## Render the document
+
+![](include/img/open-hello-world-render.png){fig-align="center"}
+
+---
+
+![](include/img/render-html-docx-pdf.png){fig-align="center"}
+
+## Inspect the HTML output
+
+![](include/img/rendered-hello-world-html.png){fig-align="center"}
+
+## Edit, save, render, inspect (repeat)
+
+![](include/img/open-hello-world.png){fig-align="center"}
+
+---
+
+![](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExYXo1ZXU3a2I2NXByaGd3NGp1bTgzMHBuZDVqcHFyNXN3ZTY2M3BtbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/64zCCtka5rWL1gE5JH/giphy.gif){fig-align="center"}
+
+# Wrap-up
+
+---
+
+```{mermaid}
+%%| fig-cap: "A sample scholarly workflow"
+flowchart LR
+  A(["Idea"]) --> B["Proposal"]
+  B --> C("Project_1")
+  B --> D("Project_2")
+  C --> E["IRB_protocol"]
+  D --> E
+  C --> F["Lab_protocol"]
+  D --> F
+  C --> G["Data_pipeline_1"]
+  D --> H["Data_pipeline_2"]
+  B --> I["Conference_presentation"]
+  F --> I
+  G --> I
+  C --> I
+  I --> J["Journal_manuscript"]
+  H --> K["Lab_mtg_report"]
+  K --> J
+  F --> J
+```
+
+---
+
+![](include/img/quarto-guide.png){.lightbox fig-align="center"}
+
+---
+
+![*You* have the power.](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXU2cHB2cjk2bHN3ejJkdnNjNno0bzlka3d2Y3duOHR1aHM0enNhMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/BtEw37CXZti8yfq3Ke/giphy.gif){fig-align="center"}
+
+## FAQs
+
+- Do I have to learn R?
+- What's wrong with X (alternative tools)?
+- My adviser prefers X, what should I do?
+
+## Take homes
+
+- Quarto $\rightarrow$ DRY WIT
+- Save time!
+- Reproducible to you $\rightarrow$ reproducible to others
+- Quarto (Part II): Reproducible research reports ([tomorrow 10:45p](https://penn-state-open-science.github.io/day-3.html##day_3_am_session_5))
+
+---
+
+:::: {.columns}
+::: {.column width=50%}
+>...**If I have seen further it is by standing on the shoulders of Giants**.
+
+Newton to Robert Hooke, 1675
+:::
+::: {.column width=50%}
+![Sir Isaac Newton from [Wikipedia](https://en.wikipedia.org/wiki/Isaac_Newton)](include/img/isaac-newton.png)
+:::
+::::
+
+# Resources
+
+## About
+
+This talk was produced using [Quarto](https://quarto.org), using the [RStudio](https://posit.co/products/open-source/rstudio/)
+Integrated Development Environment (IDE), version 2025.5.1.513.
+
+The source files are in R and R Markdown, then rendered to HTML using the
+[revealJS](https://revealjs.com) framework. 
+The HTML slides are hosted in a [GitHub repo](https://github.com/penn-state-open-science/bootcamp-2025-quarto-I) and served by GitHub pages: 
+<https://penn-state-open-science.github.io/bootcamp-2025-quarto-I/>
+
+## References
