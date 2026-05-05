@@ -1,6 +1,6 @@
 ---
-title: "Quarto: A tool for open scholarship"
-subtitle: "Part I"
+title: "Quarto: Part I"
+subtitle: "A tool for open scholarship"
 ---
 
 # Preliminaries
@@ -306,12 +306,12 @@ Newton to Robert Hooke, 1675
 
 ## About
 
-This talk was produced using [Quarto](https://quarto.org), using the [RStudio](https://posit.co/products/open-source/rstudio/)
-Integrated Development Environment (IDE), version 2025.5.1.513.
+This talk was produced using [Quarto](https://quarto.org) version 1.8.27, using the [RStudio](https://posit.co/products/open-source/rstudio/)
+Integrated Development Environment (IDE), version 2026.4.0.526.
 
 The source files are in R and R Markdown, then rendered to HTML using the
 [revealJS](https://revealjs.com) framework. 
-The HTML slides are hosted in a [GitHub repo](https://github.com/penn-state-open-science/bootcamp-2025-quarto-I) and served by GitHub pages: 
-<https://penn-state-open-science.github.io/bootcamp-2025-quarto-I/>
+The HTML slides are hosted in a [GitHub repo](https://github.com/penn-state-open-science/bootcamp-2026-quarto-I) and served by GitHub pages: 
+<https://penn-state-open-science.github.io/bootcamp-2026-quarto-I/>
 
 ## References
