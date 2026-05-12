@@ -168,12 +168,16 @@ flowchart LR
 
 # Case studies
 
-## Template repository
+## Template repository (repo)
 
 - Hosted on [GitHub](https://github.com)
 - Sample files for you to explore
 - Hello World
 - Slides
+
+## Cloning the template
+
+- Visit [<https://github.com/penn-state-open-science/bootcamp-2026-quarto-I-template>](https://github.com/penn-state-open-science/bootcamp-2026-quarto-I-template)
 
 ---
 
